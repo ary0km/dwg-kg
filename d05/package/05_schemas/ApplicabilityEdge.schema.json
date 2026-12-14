@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.dwg-kg/schemas/ApplicabilityEdge.schema.json",
+  "title": "DWG-KG Applicability Edge",
+  "type": "object",
+  "required": [
+    "relation_id",
+    "from",
+    "to",
+    "type",
+    "grade",
+    "condition_expression",
+    "scope",
+    "evidence_refs",
+    "knowledge_status",
+    "uncertainty",
+    "reviewed_by",
+    "valid_from",
+    "supersedes"
+  ],
+  "properties": {
+    "type": {
+      "const": "CANDIDATE_MECHANISM"
+    },
+    "grade": {
+      "type": "string",
+      "pattern": "^(A|B|C|D|N|U)\\*?$"
+    },
+    "condition_expression": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "knowledge_status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "deprecated",
+        "draft",
+        "rejected",
+        "reviewing",
+        "superseded"
+      ]
+    },
+    "uncertainty": {
+      "type": "string"
+    },
+    "reviewed_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "valid_from": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

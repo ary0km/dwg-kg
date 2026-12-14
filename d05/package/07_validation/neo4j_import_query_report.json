@@ -1,0 +1,55 @@
+{
+  "validated_at": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "package_version": "0.1.0",
+  "d05_doc_version": "V0.1",
+  "knowledge_status": "draft",
+  "neo4j": {
+    "product": "Neo4j Kernel",
+    "version": "5.26.1",
+    "edition": "community",
+    "install_method": "official unix tarball + Temurin JDK 21",
+    "docker_used": false,
+    "bolt": "bolt://127.0.0.1:7687",
+    "import_script": "package/06_neo4j/import_load_csv.cypher",
+    "import_executed": true,
+    "query_executed": true
+  },
+  "counts": {
+    "nodes_total": 137,
+    "nodes_by_label": {
+      "Scene": 9,
+      "SubScene": 50,
+      "GroutingMechanism": 6,
+      "Parameter": 14,
+      "ConstructionStage": 6,
+      "SafetyBoundary": 12,
+      "Rule": 39,
+      "Evidence": 1
+    },
+    "relationships_total": 374,
+    "relationships_by_type": {
+      "HAS_SUBSCENE": 50,
+      "CANDIDATE_MECHANISM": 300,
+      "ENFORCES": 15,
+      "REQUIRES_PARAMETER": 9
+    }
+  },
+  "checks": {
+    "tbm_ann_grades": {
+      "GM-PER": "D",
+      "GM-FRA": "D",
+      "GM-COM": "C",
+      "GM-JET": "D",
+      "GM-FIL": "A",
+      "GM-MIX": "D"
+    },
+    "all_u_supplement_rows": 18,
+    "approved_applicability_edges": 0,
+    "approved_relationships": 0,
+    "approved_nodes": 0,
+    "snk_wall_condition_expression": "沉井未到位/仍需下沉",
+    "pile_rows_match_d03_v0_3": true
+  },
+  "passed": true
+}

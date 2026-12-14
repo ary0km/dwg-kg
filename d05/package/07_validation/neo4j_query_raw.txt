@@ -1,0 +1,133 @@
++---------------------------+
+| label               | cnt |
++---------------------------+
+| "ConstructionStage" | 6   |
+| "Evidence"          | 1   |
+| "GroutingMechanism" | 6   |
+| "Parameter"         | 14  |
+| "Rule"              | 39  |
+| "SafetyBoundary"    | 12  |
+| "Scene"             | 9   |
+| "SubScene"          | 50  |
++---------------------------+
+
+8 rows
+ready to start consuming query after 111 ms, results consumed after another 12 ms
++-------------+
+| total_nodes |
++-------------+
+| 137         |
++-------------+
+
+1 row
+ready to start consuming query after 32 ms, results consumed after another 1 ms
++-----------------------------+
+| rel_type              | cnt |
++-----------------------------+
+| "CANDIDATE_MECHANISM" | 300 |
+| "ENFORCES"            | 15  |
+| "HAS_SUBSCENE"        | 50  |
+| "REQUIRES_PARAMETER"  | 9   |
++-----------------------------+
+
+4 rows
+ready to start consuming query after 45 ms, results consumed after another 4 ms
++------------+
+| total_rels |
++------------+
+| 374        |
++------------+
+
+1 row
+ready to start consuming query after 24 ms, results consumed after another 0 ms
++-------------------------------------------------------------------------+
+| subscene  | mechanism | grade | condition_expression | knowledge_status |
++-------------------------------------------------------------------------+
+| "TBM-ANN" | "GM-COM"  | "C"   | NULL                 | "draft"          |
+| "TBM-ANN" | "GM-FIL"  | "A"   | NULL                 | "draft"          |
+| "TBM-ANN" | "GM-FRA"  | "D"   | NULL                 | "draft"          |
+| "TBM-ANN" | "GM-JET"  | "D"   | NULL                 | "draft"          |
+| "TBM-ANN" | "GM-MIX"  | "D"   | NULL                 | "draft"          |
+| "TBM-ANN" | "GM-PER"  | "D"   | NULL                 | "draft"          |
++-------------------------------------------------------------------------+
+
+6 rows
+ready to start consuming query after 89 ms, results consumed after another 6 ms
++--------------+
+| code         |
++--------------+
+| "BUR-PRE"    |
+| "EXC-PRE"    |
+| "HDD-ADJ"    |
+| "LIN-EXT"    |
+| "LIN-FLOAT"  |
+| "LIN-VENT"   |
+| "PILE-EROS"  |
+| "PILE-FOUND" |
+| "PILE-PIPE"  |
+| "PUL-ANN"    |
+| "SNK-ADJ"    |
+| "SNK-VOID"   |
+| "SUP-BACK"   |
+| "SUP-COMP"   |
+| "SUP-LEAK"   |
+| "TBM-LOSS"   |
+| "TBM-SEC"    |
+| "TBM-TAIL"   |
++--------------+
+
+18 rows
+ready to start consuming query after 119 ms, results consumed after another 12 ms
++------------------------------+
+| approved_applicability_edges |
++------------------------------+
+| 0                            |
++------------------------------+
+
+1 row
+ready to start consuming query after 43 ms, results consumed after another 5 ms
++------------------------+
+| approved_relationships |
++------------------------+
+| 0                      |
++------------------------+
+
+1 row
+ready to start consuming query after 40 ms, results consumed after another 3 ms
++----------------+
+| approved_nodes |
++----------------+
+| 0              |
++----------------+
+
+1 row
+ready to start consuming query after 41 ms, results consumed after another 2 ms
++------------------------------------------------------------------------------------+
+| subscene   | mechanism | grade | condition_expression | uncertainty                |
++------------------------------------------------------------------------------------+
+| "SNK-WALL" | "GM-COM"  | "C"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
+| "SNK-WALL" | "GM-FIL"  | "D"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
+| "SNK-WALL" | "GM-FRA"  | "C"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
+| "SNK-WALL" | "GM-JET"  | "C"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
+| "SNK-WALL" | "GM-MIX"  | "C"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
+| "SNK-WALL" | "GM-PER"  | "C"   | "沉井未到位/仍需下沉"         | "阶段条件：仅沉井未到位/仍需下沉；已到位另判 U" |
++------------------------------------------------------------------------------------+
+
+6 rows
+ready to start consuming query after 62 ms, results consumed after another 1 ms
++-----------------------+
+| marker                |
++-----------------------+
+| "neo4j_version_probe" |
++-----------------------+
+
+1 row
+ready to start consuming query after 13 ms, results consumed after another 0 ms
++-------------------------------------------+
+| name           | versions   | edition     |
++-------------------------------------------+
+| "Neo4j Kernel" | ["5.26.1"] | "community" |
++-------------------------------------------+
+
+1 row
+ready to start consuming query after 26 ms, results consumed after another 2 ms

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.dwg-kg/schemas/Evidence.schema.json",
+  "title": "DWG-KG Evidence",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "evidence_type",
+    "review_status"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "document_number": {
+      "type": "string"
+    },
+    "page_or_clause": {
+      "type": "string"
+    },
+    "evidence_level": {
+      "type": "string"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "deprecated",
+        "draft",
+        "rejected",
+        "reviewing",
+        "superseded"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

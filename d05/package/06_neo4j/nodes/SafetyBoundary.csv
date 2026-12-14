@@ -1,0 +1,13 @@
+code:ID,:LABEL,title,statement,knowledge_status
+RB-SAFE-01,SafetyBoundary,施工介质不等于地层加固注浆,HDD钻井泥浆、顶管触变泥浆属于施工介质，不能自动认定为地层加固注浆,reviewing
+RB-SAFE-02,SafetyBoundary,环隙充填不等于远场加固,顶管管周同步注浆主要用于环隙充填，不能直接等同于远场土体加固,reviewing
+RB-SAFE-03,SafetyBoundary,套管顶拉注浆通常非主导,套管内牵引的主要问题是套管通径、错台、摩擦及牵引路径，注浆通常不是主要措施,reviewing
+RB-SAFE-04,SafetyBoundary,沉井到位前外侧注浆须专项论证,沉井未到位时对井壁外侧注浆可能增加摩阻并影响下沉、偏斜，必须专项论证,reviewing
+RB-SAFE-05,SafetyBoundary,帷幕与接缝渗漏分开,基坑止水帷幕与围护接缝局部堵漏属于不同工程任务,reviewing
+RB-SAFE-06,SafetyBoundary,桩端桩侧后注浆不等于既有桩周土,桩端、桩侧后注浆属于桩基专用技术体系，不能直接套用到既有桩周土体加固,reviewing
+RB-SAFE-07,SafetyBoundary,衬砌环隙不等于外侧土体,内衬环隙充填与管外土体加固必须分开建模,reviewing
+RB-SAFE-08,SafetyBoundary,爆管补偿注浆不是默认,碎裂管法应优先考虑施工参数与监测控制，补偿注浆不是默认措施,reviewing
+RB-SAFE-09,SafetyBoundary,压力必须写明测点,注浆压力必须注明测点，区分泵口压力、孔口压力和注浆段压力,reviewing
+RB-SAFE-10,SafetyBoundary,终止不是单一压力或方量,注浆终止应综合压力、流量、累计量、返浆、变形及目标效果,reviewing
+RB-SAFE-11,SafetyBoundary,饮用水地下水材料卫生检查,饮用水及地下水环境中，浆液材料必须单独核验卫生、浸出和环境适用性,reviewing
+RB-SAFE-12,SafetyBoundary,缺数不编造,缺少地层、水文、空间条件和试验数据时，不得编造注浆压力、孔距、注浆量等数值,reviewing

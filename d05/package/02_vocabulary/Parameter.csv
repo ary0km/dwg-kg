@@ -1,0 +1,15 @@
+code,name_zh,symbol,unit,notes,node_label,knowledge_status,source_doc,export_date,value_slot
+PA-PRESS,注浆压力,P,MPa,须带测点：泵口/孔口/注浆段,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-FLOW,注浆流量,Q,L/min,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-VOLUME,单孔注浆量,V,L或m3,过程量,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-SPACING,注浆孔距,S,m,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-ROWSPACE,排距,R,m,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-DEPTH,注浆深度,H,m,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-SEGMENT,注浆段长,L,m,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-WCRATIO,水灰比,W/C,质量比,数值待项目,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-VISCOSITY,浆液黏度,μ,mPa·s,数值待项目,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-GELTIME,凝胶时间,Tg,s或min,数值待项目,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-STOPPRESS,终止压力,Pe,MPa,须带测点,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-STOPVOLUME,终止注浆量,Ve,L或m3,不得单独作为达标依据,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-RETURN,回浆/返浆状态,-,枚举/描述,,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定
+PA-LIFT,分段提升距离,-,mm或m,与PA-SEGMENT区分,Parameter,draft,D04 V0.3 / D01 11.4,2026-12-15,待项目条件/试验确定

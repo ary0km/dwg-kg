@@ -1,0 +1,7 @@
+code,name_zh,node_label,knowledge_status,source_doc,export_date
+ST-INV,勘察阶段,ConstructionStage,draft,D02,2026-12-15
+ST-DES,设计与试验阶段,ConstructionStage,draft,D02,2026-12-15
+ST-PRE,施工前预处理,ConstructionStage,draft,D02,2026-12-15
+ST-CON,主体施工,ConstructionStage,draft,D02,2026-12-15
+ST-POST,施工后处理,ConstructionStage,draft,D02,2026-12-15
+ST-ACC,验收阶段,ConstructionStage,draft,D02,2026-12-15
