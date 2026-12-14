@@ -1,0 +1,15 @@
+property,applies_to,type,required,description
+code,Node,string,yes,唯一编码
+name_zh,Node,string,yes,中文名称
+knowledge_status,Node/Relation,enum,yes,draft/reviewing/approved/...
+grade,CANDIDATE_MECHANISM,enum,yes,A/B/C/D/N/U
+condition_expression,CANDIDATE_MECHANISM,string,no,成立条件
+scope,CANDIDATE_MECHANISM,string,no,适用范围
+evidence_refs,Relation,string,no,证据编号列表
+uncertainty,Relation,string,no,不确定性说明
+reviewed_by,Relation,string,no,审核人
+valid_from,Relation,date,no,生效日期
+supersedes,Relation,string,no,被替代关系
+unit,Parameter/Rule,string,conditional,单位
+measure_point,Parameter/Rule,string,conditional,压力测点
+value_slot,Parameter/Rule,string,yes,待项目条件/试验确定

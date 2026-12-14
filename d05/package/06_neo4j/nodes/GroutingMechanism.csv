@@ -1,0 +1,7 @@
+code:ID,:LABEL,name_zh,feature,knowledge_status
+GM-PER,GroutingMechanism,渗透注浆,浆液进入土体孔隙,draft
+GM-FRA,GroutingMechanism,劈裂注浆,浆液劈开土体并形成浆脉,draft
+GM-COM,GroutingMechanism,压密注浆,浆液挤压周边土体，实现压密或挤密,draft
+GM-JET,GroutingMechanism,高压喷射,高压射流切削、搅拌并形成固结体,draft
+GM-FIL,GroutingMechanism,空隙充填,填充已有空洞、环隙或缺失空间,draft
+GM-MIX,GroutingMechanism,原位混合固化,固化剂与原位土体混合形成加固体,draft

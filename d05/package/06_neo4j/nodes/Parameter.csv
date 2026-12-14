@@ -1,0 +1,15 @@
+code:ID,:LABEL,name_zh,symbol,unit,notes,knowledge_status,value_slot
+PA-PRESS,Parameter,注浆压力,P,MPa,须带测点：泵口/孔口/注浆段,draft,待项目条件/试验确定
+PA-FLOW,Parameter,注浆流量,Q,L/min,,draft,待项目条件/试验确定
+PA-VOLUME,Parameter,单孔注浆量,V,L或m3,过程量,draft,待项目条件/试验确定
+PA-SPACING,Parameter,注浆孔距,S,m,,draft,待项目条件/试验确定
+PA-ROWSPACE,Parameter,排距,R,m,,draft,待项目条件/试验确定
+PA-DEPTH,Parameter,注浆深度,H,m,,draft,待项目条件/试验确定
+PA-SEGMENT,Parameter,注浆段长,L,m,,draft,待项目条件/试验确定
+PA-WCRATIO,Parameter,水灰比,W/C,质量比,数值待项目,draft,待项目条件/试验确定
+PA-VISCOSITY,Parameter,浆液黏度,μ,mPa·s,数值待项目,draft,待项目条件/试验确定
+PA-GELTIME,Parameter,凝胶时间,Tg,s或min,数值待项目,draft,待项目条件/试验确定
+PA-STOPPRESS,Parameter,终止压力,Pe,MPa,须带测点,draft,待项目条件/试验确定
+PA-STOPVOLUME,Parameter,终止注浆量,Ve,L或m3,不得单独作为达标依据,draft,待项目条件/试验确定
+PA-RETURN,Parameter,回浆/返浆状态,-,枚举/描述,,draft,待项目条件/试验确定
+PA-LIFT,Parameter,分段提升距离,-,mm或m,与PA-SEGMENT区分,draft,待项目条件/试验确定

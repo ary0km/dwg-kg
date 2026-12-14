@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.dwg-kg/schemas/Parameter.schema.json",
+  "title": "DWG-KG Parameter",
+  "type": "object",
+  "required": [
+    "code",
+    "name_zh",
+    "unit",
+    "value_slot",
+    "knowledge_status"
+  ],
+  "properties": {
+    "code": {
+      "type": "string",
+      "pattern": "^PA-"
+    },
+    "name_zh": {
+      "type": "string"
+    },
+    "symbol": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "value_slot": {
+      "type": "string"
+    },
+    "knowledge_status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "deprecated",
+        "draft",
+        "rejected",
+        "reviewing",
+        "superseded"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+code:ID,:LABEL,name_zh,knowledge_status
+ST-INV,ConstructionStage,勘察阶段,draft
+ST-DES,ConstructionStage,设计与试验阶段,draft
+ST-PRE,ConstructionStage,施工前预处理,draft
+ST-CON,ConstructionStage,主体施工,draft
+ST-POST,ConstructionStage,施工后处理,draft
+ST-ACC,ConstructionStage,验收阶段,draft

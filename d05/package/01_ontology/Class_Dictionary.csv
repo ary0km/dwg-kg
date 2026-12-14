@@ -1,0 +1,11 @@
+class_id,name_zh,description,knowledge_status,source_doc
+Scene,施工场景,九个场景编码之一,draft,D01/D03
+SubScene,场景子类,D02 正式子编码,draft,D01/D03
+GroutingMechanism,注浆机理/处理方式,六类 GM,draft,D01/D03
+Parameter,工程参数,PA 词汇,draft,D01/D03
+Rule,工程规则,PR / RB-SAFE,draft,D01/D03
+SafetyBoundary,安全边界,十二条边界,draft,D01/D03
+Evidence,证据,未核验条文不填具体条款号,draft,D01/D03
+ConstructionStage,施工阶段,词汇占位,draft,D01/D03
+SpatialZone,空间区域,词汇占位,draft,D01/D03
+EngineeringObject,工程对象,词汇占位,draft,D01/D03

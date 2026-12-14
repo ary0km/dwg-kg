@@ -1,0 +1,301 @@
+relation_id,:START_ID,:END_ID,:TYPE,grade,condition_expression,scope,evidence_refs,knowledge_status,uncertainty,reviewed_by,valid_from,valid_to,supersedes,version,evidence_class
+REL-APP-EXC-PRE-GM-PER,EXC-PRE,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-PRE-GM-FRA,EXC-PRE,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-PRE-GM-COM,EXC-PRE,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-PRE-GM-JET,EXC-PRE,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-PRE-GM-FIL,EXC-PRE,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-PRE-GM-MIX,EXC-PRE,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-PRE；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-PER,EXC-WALL,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=EXC-WALL；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-FRA,EXC-WALL,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-WALL；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-COM,EXC-WALL,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-WALL；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-JET,EXC-WALL,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-WALL；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-FIL,EXC-WALL,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=EXC-WALL；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-WALL-GM-MIX,EXC-WALL,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=EXC-WALL；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-PER,EXC-BOT,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=EXC-BOT；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-FRA,EXC-BOT,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BOT；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-COM,EXC-BOT,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BOT；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-JET,EXC-BOT,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BOT；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-FIL,EXC-BOT,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=EXC-BOT；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BOT-GM-MIX,EXC-BOT,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=EXC-BOT；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-PER,EXC-BASE,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BASE；机理=GM-PER,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-FRA,EXC-BASE,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BASE；机理=GM-FRA,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-COM,EXC-BASE,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BASE；机理=GM-COM,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-JET,EXC-BASE,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BASE；机理=GM-JET,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-FIL,EXC-BASE,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=EXC-BASE；机理=GM-FIL,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-BASE-GM-MIX,EXC-BASE,GM-MIX,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-BASE；机理=GM-MIX,,draft,拆行；FIL 不继承脱空条件,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-PER,EXC-VOID,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-VOID；机理=GM-PER,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-FRA,EXC-VOID,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-VOID；机理=GM-FRA,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-COM,EXC-VOID,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-VOID；机理=GM-COM,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-JET,EXC-VOID,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-VOID；机理=GM-JET,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-FIL,EXC-VOID,GM-FIL,CANDIDATE_MECHANISM,B,已有脱空,D03矩阵初筛；子类=EXC-VOID；机理=GM-FIL,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-VOID-GM-MIX,EXC-VOID,GM-MIX,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-VOID；机理=GM-MIX,,draft,FIL=B 条件：已有脱空,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-PER,EXC-ADJ,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-ADJ；机理=GM-PER,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-FRA,EXC-ADJ,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-ADJ；机理=GM-FRA,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-COM,EXC-ADJ,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-ADJ；机理=GM-COM,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-JET,EXC-ADJ,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-ADJ；机理=GM-JET,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-FIL,EXC-ADJ,GM-FIL,CANDIDATE_MECHANISM,B,已确认空隙,D03矩阵初筛；子类=EXC-ADJ；机理=GM-FIL,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-EXC-ADJ-GM-MIX,EXC-ADJ,GM-MIX,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=EXC-ADJ；机理=GM-MIX,,draft,FIL=B 条件：已确认空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-PER,TBM-PORTAL,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-PER,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-FRA,TBM-PORTAL,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-FRA,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-COM,TBM-PORTAL,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-COM,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-JET,TBM-PORTAL,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-JET,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-FIL,TBM-PORTAL,GM-FIL,CANDIDATE_MECHANISM,B,可识别缝隙/空隙,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-FIL,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-PORTAL-GM-MIX,TBM-PORTAL,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=TBM-PORTAL；机理=GM-MIX,,draft,FIL=B 条件：可识别缝隙/空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-PER,TBM-FACE,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=TBM-FACE；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-FRA,TBM-FACE,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-FACE；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-COM,TBM-FACE,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-FACE；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-JET,TBM-FACE,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-FACE；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-FIL,TBM-FACE,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=TBM-FACE；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-FACE-GM-MIX,TBM-FACE,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=TBM-FACE；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-PER,TBM-ANN,GM-PER,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=TBM-ANN；机理=GM-PER,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-FRA,TBM-ANN,GM-FRA,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=TBM-ANN；机理=GM-FRA,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-COM,TBM-ANN,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=TBM-ANN；机理=GM-COM,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-JET,TBM-ANN,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=TBM-ANN；机理=GM-JET,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-FIL,TBM-ANN,GM-FIL,CANDIDATE_MECHANISM,A,,D03矩阵初筛；子类=TBM-ANN；机理=GM-FIL,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-ANN-GM-MIX,TBM-ANN,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=TBM-ANN；机理=GM-MIX,,draft,首要按 GM-FIL；不等于远场加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-PER,TBM-SEC,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-FRA,TBM-SEC,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-COM,TBM-SEC,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-JET,TBM-SEC,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-FIL,TBM-SEC,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-SEC-GM-MIX,TBM-SEC,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-SEC；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-PER,TBM-LOSS,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-FRA,TBM-LOSS,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-COM,TBM-LOSS,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-JET,TBM-LOSS,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-FIL,TBM-LOSS,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-LOSS-GM-MIX,TBM-LOSS,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-LOSS；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-PER,TBM-TAIL,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-FRA,TBM-TAIL,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-COM,TBM-TAIL,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-JET,TBM-TAIL,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-FIL,TBM-TAIL,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-TBM-TAIL-GM-MIX,TBM-TAIL,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=TBM-TAIL；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-PER,HDD-PILOT,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-PER,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-FRA,HDD-PILOT,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-FRA,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-COM,HDD-PILOT,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-COM,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-JET,HDD-PILOT,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-JET,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-FIL,HDD-PILOT,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-FIL,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PILOT-GM-MIX,HDD-PILOT,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PILOT；机理=GM-MIX,,draft,钻进泥浆不等于地层固结浆液,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-PER,HDD-REAM,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-PER,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-FRA,HDD-REAM,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-FRA,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-COM,HDD-REAM,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-COM,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-JET,HDD-REAM,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-JET,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-FIL,HDD-REAM,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-FIL,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-REAM-GM-MIX,HDD-REAM,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-REAM；机理=GM-MIX,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-PER,HDD-PULL,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-PER,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-FRA,HDD-PULL,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-FRA,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-COM,HDD-PULL,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-COM,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-JET,HDD-PULL,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-JET,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-FIL,HDD-PULL,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-FIL,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-PULL-GM-MIX,HDD-PULL,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-PULL；机理=GM-MIX,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-PER,HDD-FLUID,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-PER,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-FRA,HDD-FLUID,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-FRA,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-COM,HDD-FLUID,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-COM,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-JET,HDD-FLUID,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-JET,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-FIL,HDD-FLUID,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-FIL,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-FLUID-GM-MIX,HDD-FLUID,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=HDD-FLUID；机理=GM-MIX,,draft,施工介质边界,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-PER,PUL-CASING,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-PER,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-FRA,PUL-CASING,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-FRA,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-COM,PUL-CASING,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-COM,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-JET,PUL-CASING,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-JET,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-FIL,PUL-CASING,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-FIL,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-CASING-GM-MIX,PUL-CASING,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=PUL-CASING；机理=GM-MIX,,draft,注浆通常非主要措施,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-PER,PUL-ANN,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-FRA,PUL-ANN,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-COM,PUL-ANN,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-JET,PUL-ANN,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-FIL,PUL-ANN,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PUL-ANN-GM-MIX,PUL-ANN,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PUL-ANN；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-PER,HDD-ADJ,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-FRA,HDD-ADJ,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-COM,HDD-ADJ,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-JET,HDD-ADJ,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-FIL,HDD-ADJ,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-HDD-ADJ-GM-MIX,HDD-ADJ,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=HDD-ADJ；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-PER,SNK-WALL,GM-PER,CANDIDATE_MECHANISM,C,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-PER,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-FRA,SNK-WALL,GM-FRA,CANDIDATE_MECHANISM,C,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-FRA,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-COM,SNK-WALL,GM-COM,CANDIDATE_MECHANISM,C,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-COM,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-JET,SNK-WALL,GM-JET,CANDIDATE_MECHANISM,C,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-JET,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-FIL,SNK-WALL,GM-FIL,CANDIDATE_MECHANISM,D,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-FIL,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-WALL-GM-MIX,SNK-WALL,GM-MIX,CANDIDATE_MECHANISM,C,沉井未到位/仍需下沉,D03矩阵初筛；子类=SNK-WALL；机理=GM-MIX,,draft,阶段条件：仅沉井未到位/仍需下沉；已到位另判 U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-PER,SNK-EDGE,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-PER,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-FRA,SNK-EDGE,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-FRA,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-COM,SNK-EDGE,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-COM,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-JET,SNK-EDGE,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-JET,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-FIL,SNK-EDGE,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-FIL,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-EDGE-GM-MIX,SNK-EDGE,GM-MIX,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-EDGE；机理=GM-MIX,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-PER,SNK-BOT,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-BOT；机理=GM-PER,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-FRA,SNK-BOT,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-BOT；机理=GM-FRA,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-COM,SNK-BOT,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-BOT；机理=GM-COM,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-JET,SNK-BOT,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-BOT；机理=GM-JET,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-FIL,SNK-BOT,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-BOT；机理=GM-FIL,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-BOT-GM-MIX,SNK-BOT,GM-MIX,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-BOT；机理=GM-MIX,,draft,拆行；FIL 不继承封底空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-PER,SNK-SEAL,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-FRA,SNK-SEAL,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-COM,SNK-SEAL,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-JET,SNK-SEAL,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-FIL,SNK-SEAL,GM-FIL,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-SEAL-GM-MIX,SNK-SEAL,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SNK-SEAL；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-PER,SNK-VOID,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-FRA,SNK-VOID,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-COM,SNK-VOID,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-JET,SNK-VOID,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-FIL,SNK-VOID,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-VOID-GM-MIX,SNK-VOID,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-VOID；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-PER,SNK-ADJ,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-FRA,SNK-ADJ,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-COM,SNK-ADJ,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-JET,SNK-ADJ,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-FIL,SNK-ADJ,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SNK-ADJ-GM-MIX,SNK-ADJ,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SNK-ADJ；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-PER,SUP-CUR,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-CUR；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-FRA,SUP-CUR,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-CUR；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-COM,SUP-CUR,GM-COM,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-CUR；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-JET,SUP-CUR,GM-JET,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-CUR；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-FIL,SUP-CUR,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-CUR；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-CUR-GM-MIX,SUP-CUR,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-CUR；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-PER,SUP-JNT,GM-PER,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-JNT；机理=GM-PER,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-FRA,SUP-JNT,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-JNT；机理=GM-FRA,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-COM,SUP-JNT,GM-COM,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-JNT；机理=GM-COM,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-JET,SUP-JNT,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-JNT；机理=GM-JET,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-FIL,SUP-JNT,GM-FIL,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-JNT；机理=GM-FIL,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-JNT-GM-MIX,SUP-JNT,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-JNT；机理=GM-MIX,,draft,接缝堵漏不等于整体帷幕,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-PER,SUP-BOT,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-BOT；机理=GM-PER,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-FRA,SUP-BOT,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-BOT；机理=GM-FRA,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-COM,SUP-BOT,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-BOT；机理=GM-COM,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-JET,SUP-BOT,GM-JET,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-BOT；机理=GM-JET,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-FIL,SUP-BOT,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-BOT；机理=GM-FIL,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BOT-GM-MIX,SUP-BOT,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-BOT；机理=GM-MIX,,draft,照抄 D03 V0.2,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-PER,SUP-HEV,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-HEV；机理=GM-PER,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-FRA,SUP-HEV,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-HEV；机理=GM-FRA,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-COM,SUP-HEV,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=SUP-HEV；机理=GM-COM,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-JET,SUP-HEV,GM-JET,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-HEV；机理=GM-JET,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-FIL,SUP-HEV,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=SUP-HEV；机理=GM-FIL,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-HEV-GM-MIX,SUP-HEV,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=SUP-HEV；机理=GM-MIX,,draft,不代替整体稳定验算,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-PER,SUP-BACK,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-FRA,SUP-BACK,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-COM,SUP-BACK,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-JET,SUP-BACK,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-FIL,SUP-BACK,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-BACK-GM-MIX,SUP-BACK,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-BACK；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-PER,SUP-COMP,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-FRA,SUP-COMP,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-COM,SUP-COMP,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-JET,SUP-COMP,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-FIL,SUP-COMP,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-COMP-GM-MIX,SUP-COMP,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-COMP；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-PER,SUP-LEAK,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-FRA,SUP-LEAK,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-COM,SUP-LEAK,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-JET,SUP-LEAK,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-FIL,SUP-LEAK,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-SUP-LEAK-GM-MIX,SUP-LEAK,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=SUP-LEAK；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-PER,PILE-END,GM-PER,CANDIDATE_MECHANISM,C*,,D03矩阵初筛；子类=PILE-END；机理=GM-PER,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-FRA,PILE-END,GM-FRA,CANDIDATE_MECHANISM,C*,,D03矩阵初筛；子类=PILE-END；机理=GM-FRA,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-COM,PILE-END,GM-COM,CANDIDATE_MECHANISM,B*,,D03矩阵初筛；子类=PILE-END；机理=GM-COM,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-JET,PILE-END,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=PILE-END；机理=GM-JET,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-FIL,PILE-END,GM-FIL,CANDIDATE_MECHANISM,B*,,D03矩阵初筛；子类=PILE-END；机理=GM-FIL,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-END-GM-MIX,PILE-END,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=PILE-END；机理=GM-MIX,,draft,星号表示桩基专用后注浆内部候选，非既有桩周,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-PER,PILE-SIDE,GM-PER,CANDIDATE_MECHANISM,C*,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-PER,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-FRA,PILE-SIDE,GM-FRA,CANDIDATE_MECHANISM,C*,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-FRA,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-COM,PILE-SIDE,GM-COM,CANDIDATE_MECHANISM,B*,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-COM,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-JET,PILE-SIDE,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-JET,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-FIL,PILE-SIDE,GM-FIL,CANDIDATE_MECHANISM,B*,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-FIL,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-SIDE-GM-MIX,PILE-SIDE,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=PILE-SIDE；机理=GM-MIX,,draft,星号表示桩基专用后注浆内部候选,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-PER,PILE-ADJ,GM-PER,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-PER,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-FRA,PILE-ADJ,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-FRA,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-COM,PILE-ADJ,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-COM,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-JET,PILE-ADJ,GM-JET,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-JET,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-FIL,PILE-ADJ,GM-FIL,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-FIL,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-ADJ-GM-MIX,PILE-ADJ,GM-MIX,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=PILE-ADJ；机理=GM-MIX,,draft,不可套用桩端/桩侧后注浆规则,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-PER,PILE-FOUND,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-FRA,PILE-FOUND,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-COM,PILE-FOUND,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-JET,PILE-FOUND,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-FIL,PILE-FOUND,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-FOUND-GM-MIX,PILE-FOUND,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-FOUND；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-PER,PILE-PIPE,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-FRA,PILE-PIPE,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-COM,PILE-PIPE,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-JET,PILE-PIPE,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-FIL,PILE-PIPE,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-PIPE-GM-MIX,PILE-PIPE,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-PIPE；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-PER,PILE-EROS,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-FRA,PILE-EROS,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-COM,PILE-EROS,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-JET,PILE-EROS,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-FIL,PILE-EROS,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-PILE-EROS-GM-MIX,PILE-EROS,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=PILE-EROS；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-PER,LIN-ANN,GM-PER,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-ANN；机理=GM-PER,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-FRA,LIN-ANN,GM-FRA,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-ANN；机理=GM-FRA,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-COM,LIN-ANN,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=LIN-ANN；机理=GM-COM,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-JET,LIN-ANN,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-ANN；机理=GM-JET,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-FIL,LIN-ANN,GM-FIL,CANDIDATE_MECHANISM,A,,D03矩阵初筛；子类=LIN-ANN；机理=GM-FIL,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-ANN-GM-MIX,LIN-ANN,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-ANN；机理=GM-MIX,,draft,环隙充填不等于管外土体加固,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-PER,LIN-END,GM-PER,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-END；机理=GM-PER,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-FRA,LIN-END,GM-FRA,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-END；机理=GM-FRA,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-COM,LIN-END,GM-COM,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-END；机理=GM-COM,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-JET,LIN-END,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-END；机理=GM-JET,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-FIL,LIN-END,GM-FIL,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=LIN-END；机理=GM-FIL,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-END-GM-MIX,LIN-END,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-END；机理=GM-MIX,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-PER,LIN-VENT,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-FRA,LIN-VENT,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-COM,LIN-VENT,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-JET,LIN-VENT,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-FIL,LIN-VENT,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VENT-GM-MIX,LIN-VENT,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-VENT；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-PER,LIN-VOID,GM-PER,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-VOID；机理=GM-PER,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-FRA,LIN-VOID,GM-FRA,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-VOID；机理=GM-FRA,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-COM,LIN-VOID,GM-COM,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-VOID；机理=GM-COM,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-JET,LIN-VOID,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-VOID；机理=GM-JET,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-FIL,LIN-VOID,GM-FIL,CANDIDATE_MECHANISM,B,,D03矩阵初筛；子类=LIN-VOID；机理=GM-FIL,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-VOID-GM-MIX,LIN-VOID,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=LIN-VOID；机理=GM-MIX,,draft,拆行承袭合并行，未独立重定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-PER,LIN-FLOAT,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-FRA,LIN-FLOAT,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-COM,LIN-FLOAT,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-JET,LIN-FLOAT,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-FIL,LIN-FLOAT,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-FLOAT-GM-MIX,LIN-FLOAT,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-FLOAT；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-PER,LIN-EXT,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-FRA,LIN-EXT,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-COM,LIN-EXT,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-JET,LIN-EXT,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-FIL,LIN-EXT,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-LIN-EXT-GM-MIX,LIN-EXT,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=LIN-EXT；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级；禁止借用 LIN-ANN FIL=A,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-PER,BUR-EXP,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-PER,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-FRA,BUR-EXP,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-FRA,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-COM,BUR-EXP,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-COM,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-JET,BUR-EXP,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-JET,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-FIL,BUR-EXP,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-FIL,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-EXP-GM-MIX,BUR-EXP,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-EXP；机理=GM-MIX,,draft,优先施工参数与监测；非默认注浆,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-PER,BUR-SOIL,GM-PER,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-PER,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-FRA,BUR-SOIL,GM-FRA,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-FRA,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-COM,BUR-SOIL,GM-COM,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-COM,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-JET,BUR-SOIL,GM-JET,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-JET,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-FIL,BUR-SOIL,GM-FIL,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-FIL,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-SOIL-GM-MIX,BUR-SOIL,GM-MIX,CANDIDATE_MECHANISM,N,,D03矩阵初筛；子类=BUR-SOIL；机理=GM-MIX,,draft,转补偿应走 BUR-COMP,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-PER,BUR-ADJ,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-PER,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-FRA,BUR-ADJ,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-FRA,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-COM,BUR-ADJ,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-COM,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-JET,BUR-ADJ,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-JET,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-FIL,BUR-ADJ,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-FIL,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-ADJ-GM-MIX,BUR-ADJ,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-ADJ；机理=GM-MIX,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-PER,BUR-FOUND,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-PER,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-FRA,BUR-FOUND,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-FRA,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-COM,BUR-FOUND,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-COM,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-JET,BUR-FOUND,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-JET,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-FIL,BUR-FOUND,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-FIL,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-FOUND-GM-MIX,BUR-FOUND,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-FOUND；机理=GM-MIX,,draft,保护不等于默认补偿注浆；FIL=U,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-PER,BUR-PRE,GM-PER,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-PER,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-FRA,BUR-PRE,GM-FRA,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-FRA,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-COM,BUR-PRE,GM-COM,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-COM,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-JET,BUR-PRE,GM-JET,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-JET,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-FIL,BUR-PRE,GM-FIL,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-FIL,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-PRE-GM-MIX,BUR-PRE,GM-MIX,CANDIDATE_MECHANISM,U,,D03矩阵初筛；子类=BUR-PRE；机理=GM-MIX,,draft,D03 V0.3 补行仍为 U，未新定级；补行未新定级,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-PER,BUR-COMP,GM-PER,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-COMP；机理=GM-PER,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-FRA,BUR-COMP,GM-FRA,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-COMP；机理=GM-FRA,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-COM,BUR-COMP,GM-COM,CANDIDATE_MECHANISM,C,,D03矩阵初筛；子类=BUR-COMP；机理=GM-COM,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-JET,BUR-COMP,GM-JET,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-COMP；机理=GM-JET,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-FIL,BUR-COMP,GM-FIL,CANDIDATE_MECHANISM,B,已证实空隙,D03矩阵初筛；子类=BUR-COMP；机理=GM-FIL,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending
+REL-APP-BUR-COMP-GM-MIX,BUR-COMP,GM-MIX,CANDIDATE_MECHANISM,D,,D03矩阵初筛；子类=BUR-COMP；机理=GM-MIX,,draft,FIL=B 条件：已证实空隙,,2026-12-15,,,0.1,E4/expert_rule_pending

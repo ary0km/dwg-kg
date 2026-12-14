@@ -1,0 +1,10 @@
+code:ID,:LABEL,name_zh,description,knowledge_status
+SC-EXC,Scene,沟槽开挖施工,明挖沟槽及槽壁/槽底/管基/邻近设施相关注浆任务,draft
+SC-TBM,Scene,顶管施工,洞门、掌子面、管周环隙、地层损失等,draft
+SC-HDD,Scene,水平定向钻施工,导向孔、扩孔、回拖、泥浆循环,draft
+SC-PUL,Scene,套管内牵引施工,套管通径、错台、摩擦、牵引路径,draft
+SC-SNK,Scene,沉井施工,井壁外侧、刃脚、井底、封底、下沉阻力,draft
+SC-SUP,Scene,基坑支护施工,止水帷幕、接缝堵漏、坑底加固、抗突涌,draft
+SC-PILE,Scene,架空管桥桩基施工,桩端/桩侧后注浆、既有桩周土体加固,draft
+SC-LIN,Scene,管道内衬修复,内衬环隙充填、端部封堵、抗浮,draft
+SC-BUR,Scene,碎裂管法修复,扩径挤土、邻近设施影响、补偿措施,draft

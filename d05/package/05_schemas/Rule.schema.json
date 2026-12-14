@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.dwg-kg/schemas/Rule.schema.json",
+  "title": "DWG-KG Rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "title",
+    "category",
+    "knowledge_status",
+    "value_slot"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "parameter_id": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "measure_point": {
+      "type": "string"
+    },
+    "evidence_level": {
+      "type": "string"
+    },
+    "source_class": {
+      "type": "string"
+    },
+    "value_slot": {
+      "type": "string"
+    },
+    "applicability": {
+      "type": "string",
+      "pattern": "^(A|B|C|D|N|U)$"
+    },
+    "knowledge_status": {
+      "type": "string",
+      "enum": [
+        "approved",
+        "deprecated",
+        "draft",
+        "rejected",
+        "reviewing",
+        "superseded"
+      ]
+    }
+  },
+  "additionalProperties": true
+}
